@@ -22,9 +22,15 @@ have to do a world rebuild -- no getting around that!
 
 # Gradually switching over to GentooLTO
 
+
 GentooLTO can now be used in a "soft" configuration where a full system rebuild is not necessary.
 After ensuring your GCC, binutils, and glibc meet the standard GentooLTO requirements, simply modify
-`make.conf` as per the GentooLTO instructions, but instead of rebuilding `@world`, use `lto-rebuild -r`.
+`make.conf` as per the GentooLTO instructions, but instead of rebuilding `@world`, use:
+
+~~~
+`lto-rebuild -r`
+~~~
+
 This will rebuild the minimal set of packages required to ensure your future updates run smoothly.
 Newly updated and emerged packages will be built with LTO, and your system will gradually be converted to a fully LTO
 system over time.
