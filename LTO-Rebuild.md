@@ -28,7 +28,7 @@ After ensuring your GCC, binutils, and glibc meet the standard GentooLTO require
 `make.conf` as per the GentooLTO instructions, but instead of rebuilding `@world`, use:
 
 ~~~
-`lto-rebuild -r`
+lto-rebuild -r
 ~~~
 
 This will rebuild the minimal set of packages required to ensure your future updates run smoothly.
