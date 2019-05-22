@@ -6,6 +6,8 @@ Note: to disable PIE, simply setting `USE=-pie` isn't enough in your `make.conf`
 sys-devel/gcc -pie
 ~~~
 
+See this thread for more information about PIE: https://github.com/InBetweenNames/gentooLTO/issues/261#issuecomment-480459711
+
 Most Gentoo-ers have `-march=native -O2` in their `CFLAGS` and `CXXFLAGS`.  Using `-march` is a good idea as it allows GCC to tune it's code generation to your specific processor.  I've enabled all of the GentooLTO default flags in mine, which can be found in `make.conf.lto`.
 
 I'm also running `-fno-plt` with Gentoo Prelink.  This will likely not be default, but will be a supported
