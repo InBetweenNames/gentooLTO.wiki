@@ -8,10 +8,6 @@ sys-devel/gcc -pie
 
 Most Gentoo-ers have `-march=native -O2` in their `CFLAGS` and `CXXFLAGS`.  Using `-march` is a good idea as it allows GCC to tune it's code generation to your specific processor.  I've enabled all of the GentooLTO default flags in mine, which can be found in `make.conf.lto`.
 
-The extra flags I am running (which may be made default if successful) are:
-* `-fipa-pta`
-* `-fdevirtualize-at-ltrans`
-
 I'm also running `-fno-plt` with Gentoo Prelink.  This will likely not be default, but will be a supported
 configuration.  The reason it will likely not be default is that it throws away lazy binding, and some users may need
 lazy binding on their systems.
