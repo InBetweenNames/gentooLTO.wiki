@@ -11,7 +11,7 @@ Some packages don't fully respect LDFLAGS, for various reasons.  These tend to m
 ## Linker problems
 
 The default linker used by `sys-devel/binutils` is `ld.bfd`.  This linker is older but generally has been considered
-more reliable than `ld.gold`, which is newer and generally faster.  It has been observed that `ld.gold` enables certain packages to
+more reliable than `ld.gold`, which is newer and generally faster, but also is not really maintainedi (#351).  It has been observed that `ld.gold` enables certain packages to
 build that `ld.bfd` has trouble with, however.  Try switching to `ld.gold` if the package fails to build if you haven't already.
 In the future, it is likely GentooLTO will begin mandating `ld.gold` as the default linker.  You can switch to `ld.gold`
 by running `binutils-config --linker ld.gold`.
