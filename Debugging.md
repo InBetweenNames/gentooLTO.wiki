@@ -27,8 +27,7 @@ These are rare, but they do happen.  When this happens, I usually force down to 
 ## -fipa-pta problems
 
 `-fipa-pta` was broken until GCC 9.1.0.  It is disabled by default but will be re-enabled in the near future.
-All users are expected to migrate to GCC 9.1.0 as soon as possible.  An ebuild is provided in the overlay.
-Interested users can opt-in manually by adding `-fipa-pta` to their `CFLAGS` for now.
+All users are expected to migrate to the latest GCC as soon as possible.
 
 ## Workflow for debugging a build failure
 
