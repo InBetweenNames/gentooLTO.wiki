@@ -26,8 +26,8 @@ These are rare, but they do happen.  When this happens, I usually force down to 
 
 ## -fipa-pta problems
 
-`-fipa-pta` was broken until GCC 9.1.0.  It is disabled by default but will be re-enabled in the near future.
-All users are expected to migrate to the latest GCC as soon as possible.
+`-fipa-pta` was broken until GCC 9.1.0.  As we are on the latest GCC, this is now a part of the GentooLTO default
+configuration.
 
 ## Workflow for debugging a build failure
 
