@@ -39,6 +39,7 @@ configuration.
 * If that doesn't work, try removing -fdevirtualize-at-ltrans (if in use): `*FLAGS-="-fdevirtualize-at-ltrans"`
 * If that doesn't work, try removing -O3: `/-O3/-O2`
 * If that doesn't work, try removing LTO: `*FLAGS-=-flto*`
+* If that doesn't work, try adding `-fcommon` (not an LTO bug, but of interest anyways)
 * If that doesn't work, try switching linkers (from ld.bfd to ld.gold or backwards)
 * If that doesn't work, it's probably not an LTO error, but submit it anyway and we'll take a look.
 

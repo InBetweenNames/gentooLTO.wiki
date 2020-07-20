@@ -14,7 +14,6 @@ I'm also running `-fno-plt` with Gentoo Prelink.  This will likely not be defaul
 configuration.  The reason it will likely not be default is that it throws away lazy binding, and some users may need
 lazy binding on their systems.
 
-I also plan to test `-fno-common` shortly.  We have recently accepted pull requests relating to this flag.  It may be
-made default in the future, depending on how badly it breaks C semantics.
+One last thing is that I have patched GCC sources to remove fortification on certain headers.
 
 My Portage profile is `default/linux/amd64/17.1/desktop/plasma`.

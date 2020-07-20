@@ -9,9 +9,9 @@ To facilitate this, Shane created a patch for `gcc-config` that creates this sym
 ls -l /usr/x86_64-pc-linux-gnu/binutils-bin/lib/bfd-plugins/liblto_plugin.so
 ~~~
 
-This should point to your active GCC's `liblto_plugin.so`.  For example, for GCC 9.3.0, it should look something like:
+This should point to your active GCC's `liblto_plugin.so`.  For example, for GCC 10.1.0, it should look something like:
 
 ~~~
-> ls /usr/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -la
-> lrwxrwxrwx 1 root root 22 Oct 13 09:17 /usr/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -> liblto_plugin.so.0.0.0*
+> ls /usr/libexec/gcc/x86_64-pc-linux-gnu/10.1.0/liblto_plugin.so -la
+> lrwxrwxrwx 1 root root 22 Oct 13 09:17 /usr/libexec/gcc/x86_64-pc-linux-gnu/10.1.0/liblto_plugin.so -> liblto_plugin.so.0.0.0*
 ~~~
